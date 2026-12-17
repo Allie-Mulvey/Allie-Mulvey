@@ -13,10 +13,10 @@ Microsoft Applications
 
 ## Course Highlights
 
-#### BAIS:4280 - Cybersecurity
-#### BAIS:3250 - Data Wrangling
-#### BAIS: 3500 - Data Mining
-#### BAIS: 3200 - Database Management
-#### BAIS: 3020 - Computational Thinking
+- BAIS:4280 - Cybersecurity
+- BAIS:3250 - Data Wrangling
+- BAIS: 3500 - Data Mining
+- BAIS: 3200 - Database Management
+- BAIS: 3020 - Computational Thinking
 
 
