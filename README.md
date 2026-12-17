@@ -1,13 +1,13 @@
-# Hello! I'm Allison Mulvey 👋
+## Hello! I'm Allison Mulvey 👋
 
-#### I'm a Business Analytics and Information Systems student at The University of Iowa. I am a senior graduating in May 2027
+### I'm a Business Analytics and Information Systems student at The University of Iowa. I am a senior graduating in May 2027
 
 ## Linkedin
 www.linkedin.com/in/allisonmulvey
 
 
 
-## Current Skills
+### Current Skills
 - Python
 - Orange
 - SQL
@@ -15,7 +15,7 @@ www.linkedin.com/in/allisonmulvey
 
 
 
-## Course Highlights
+### Course Highlights
 
 - BAIS:4280 - Cybersecurity
 - BAIS:3250 - Data Wrangling
