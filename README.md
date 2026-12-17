@@ -4,10 +4,10 @@
 
 
 ## Current Skills
-#### Python
-#### Orange
-#### SQL
-#### Microsoft Applications
+Python
+Orange
+SQL
+Microsoft Applications
 
 
 
