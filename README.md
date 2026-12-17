@@ -2,21 +2,22 @@
 
 #### I'm a Business Analytics and Information Systems student at The University of Iowa. I am a senior graduating in May 2027
 
+
 ## Current Skills
-#### ![Python](https://shields.io)
-#### ![Orange](https://shields.io)
-#### ![SQL](https://shields.io)
-#### Microsoft Applications(https://shields.io)
-<!--
+#### Python
+#### Orange
+#### SQL
+#### Microsoft Applications
 
 
-### Course Highlights
 
-* BAIS:4280 - Cybersecurity
-* BAIS:3250 - Data Wrangling
-* BAIS: 3500 - Data Mining
-* BAIS: 3200 - Database Management
-* BAIS: 3020 - Computational Thinking
+## Course Highlights
+
+#### BAIS:4280 - Cybersecurity
+#### BAIS:3250 - Data Wrangling
+#### BAIS: 3500 - Data Mining
+#### BAIS: 3200 - Database Management
+#### BAIS: 3020 - Computational Thinking
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
