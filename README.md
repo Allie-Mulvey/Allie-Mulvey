@@ -5,8 +5,8 @@
 ## Current Skills
 #### ![Python](https://shields.io)
 #### ![Orange](https://shields.io)
-![SQL](https://shields.io)
-![Microsoft Applications](https://shields.io)
+#### ![SQL](https://shields.io)
+#### Microsoft Applications(https://shields.io)
 <!--
 
 
