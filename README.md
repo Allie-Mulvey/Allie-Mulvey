@@ -2,6 +2,10 @@
 
 #### I'm a Business Analytics and Information Systems student at The University of Iowa. I am a senior graduating in May 2027
 
+# Linkedin
+www.linkedin.com/in/allisonmulvey
+
+
 
 ## Current Skills
 - Python
